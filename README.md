@@ -2558,6 +2558,7 @@
 - [terraform-aws](#terraform-aws)
 - [terraform-cloud](#terraform-cloud)
 - [terraform-configurations](#terraform-configurations)
+- [terraform-enterprise](#terraform-enterprise)
 - [terraform-gcp](#terraform-gcp)
 - [terraform-github-actions](#terraform-github-actions)
 - [terraform-modules](#terraform-modules)
@@ -18818,6 +18819,10 @@
 
 - [shihanng/tfvar](https://github.com/shihanng/tfvar) - Terraform's variable definitions template generator.
 - [GoogleCloudPlatform/terraformer](https://github.com/GoogleCloudPlatform/terraformer) - CLI tool to generate terraform files from existing infrastructure (reverse Terraform). Infrastructure to Code
+
+## terraform-enterprise 
+
+- [terrakube-io/terrakube](https://github.com/terrakube-io/terrakube) - Open source IaC Automation and Collaboration Software.
 
 ## terraform-gcp 
 
