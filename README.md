@@ -7,7 +7,6 @@
 
 - [12-factor](#12-factor)
 - [12-factor-agents](#12-factor-agents)
-- [a11y](#a11y)
 - [ab-testing](#ab-testing)
 - [abstract-syntax-tree](#abstract-syntax-tree)
 - [abtest](#abtest)
@@ -80,6 +79,7 @@
 - [ai-search-engine](#ai-search-engine)
 - [ai-security](#ai-security)
 - [ai-seo](#ai-seo)
+- [ai-slop](#ai-slop)
 - [ai-software-engineering](#ai-software-engineering)
 - [ai-sre](#ai-sre)
 - [ai-tools](#ai-tools)
@@ -353,6 +353,7 @@
 - [cards-against-humanity](#cards-against-humanity)
 - [career](#career)
 - [career-guide](#career-guide)
+- [case-studies](#case-studies)
 - [cc-by](#cc-by)
 - [cd](#cd)
 - [cde](#cde)
@@ -882,6 +883,7 @@
 - [ecr](#ecr)
 - [ecs](#ecs)
 - [edges](#edges)
+- [editing](#editing)
 - [editor](#editor)
 - [edn](#edn)
 - [edtech](#edtech)
@@ -993,6 +995,7 @@
 - [fedora](#fedora)
 - [feed](#feed)
 - [feedback](#feedback)
+- [ffmpeg](#ffmpeg)
 - [fig](#fig)
 - [file](#file)
 - [file-explorer](#file-explorer)
@@ -1808,7 +1811,6 @@
 - [ocaml](#ocaml)
 - [oci](#oci)
 - [ocr](#ocr)
-- [ocr-recognition](#ocr-recognition)
 - [offline-capable](#offline-capable)
 - [offline-llm](#offline-llm)
 - [oh-my-zsh](#oh-my-zsh)
@@ -2218,6 +2220,7 @@
 - [rss-feed](#rss-feed)
 - [rsshub](#rsshub)
 - [rtl-sdr](#rtl-sdr)
+- [rtmp](#rtmp)
 - [rubocop](#rubocop)
 - [ruby](#ruby)
 - [ruby-gem](#ruby-gem)
@@ -2457,9 +2460,6 @@
 - [strategy](#strategy)
 - [stream-processing](#stream-processing)
 - [streamable-http](#streamable-http)
-- [streamer](#streamer)
-- [streamer-site](#streamer-site)
-- [streamer-tool](#streamer-tool)
 - [streaming](#streaming)
 - [stress-testing](#stress-testing)
 - [structurizr](#structurizr)
@@ -2522,7 +2522,6 @@
 - [systems-programming](#systems-programming)
 - [systems-thinking](#systems-thinking)
 - [t3-stack](#t3-stack)
-- [tables](#tables)
 - [tabletop](#tabletop)
 - [tabletop-simulator](#tabletop-simulator)
 - [tacos](#tacos)
@@ -2596,6 +2595,7 @@
 - [testing-practices](#testing-practices)
 - [testing-tools](#testing-tools)
 - [tex](#tex)
+- [text-analysis](#text-analysis)
 - [text-generation](#text-generation)
 - [text-processing](#text-processing)
 - [text-to-diagram](#text-to-diagram)
@@ -2738,7 +2738,6 @@
 - [vibe-coding](#vibe-coding)
 - [video](#video)
 - [video-player](#video-player)
-- [video-sharing](#video-sharing)
 - [video-streaming](#video-streaming)
 - [videos](#videos)
 - [vim](#vim)
@@ -2800,6 +2799,7 @@
 - [webgl](#webgl)
 - [webp](#webp)
 - [webperf](#webperf)
+- [webrtc](#webrtc)
 - [website](#website)
 - [website-monitor](#website-monitor)
 - [websocket](#websocket)
@@ -2862,10 +2862,6 @@
 
 - [humanlayer/12-factor-agents](https://github.com/humanlayer/12-factor-agents) - What are the principles we can use to build LLM-powered software that is actually good enough to put in the hands of production customers?
 
-## a11y 
-
-- [opendataloader-project/opendataloader-pdf](https://github.com/opendataloader-project/opendataloader-pdf) - PDF Parser for AI-ready data. Automate PDF accessibility. Open-source.
-
 ## ab-testing 
 
 - [fluxcd/flagger](https://github.com/fluxcd/flagger) - Progressive delivery Kubernetes operator (Canary, A/B Testing and Blue/Green deployments)
@@ -2913,7 +2909,6 @@
 ## accessibility 
 
 - [glebis/humane-agentic-design](https://github.com/glebis/humane-agentic-design) - Humane Agentic Design — a human-centric design method cycle for people and agents
-- [opendataloader-project/opendataloader-pdf](https://github.com/opendataloader-project/opendataloader-pdf) - PDF Parser for AI-ready data. Automate PDF accessibility. Open-source.
 
 ## acme 
 
@@ -3002,7 +2997,7 @@
 
 ## agent-harness 
 
-- [microsoft/FreeHand](https://github.com/microsoft/FreeHand) - An agent harness that leaves the decisions to the model: one bash tool, a ~200-word prompt, a context the model manages itself, and a meter for context, cost and time. Preset workflows help weaker mod
+- [microsoft/FreeHand](https://github.com/microsoft/FreeHand) - The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hold frontier ones back. Freehand keeps only one bash tool, a ~200-word prompt, a context the model manages itsel
 - [Picrew/awesome-agent-harness](https://github.com/Picrew/awesome-agent-harness) - An awesome list of Agent Harness engineering resources, including GitHub projects, tools, benchmarks, and practical guides.
 
 ## agent-memory 
@@ -3012,7 +3007,7 @@
 ## agent-orchestration 
 
 - [paperclipai/paperclip](https://github.com/paperclipai/paperclip) - The open-source app everyone uses to manage agents at work
-- [superplanehq/superplane](https://github.com/superplanehq/superplane) - Open source workflow engine for building and running your software factory.
+- [superplanehq/superplane](https://github.com/superplanehq/superplane) - Open Source automation engine for building your own software factory.
 - [caipe-io/ai-platform-engineering](https://github.com/caipe-io/ai-platform-engineering) - CAIPE is an open-source AI platform for building, governing, and operating AI agents and agentic workflows
 - [gogs/gogs](https://github.com/gogs/gogs) - The painless way to host your own Git service
 
@@ -3050,6 +3045,7 @@
 
 ## agentic-ai 
 
+- [warpdotdev/open-factory-spec](https://github.com/warpdotdev/open-factory-spec) - Open Factory Spec is an open, declarative specification for building software factories.
 - [enroute-sh/enroute](https://github.com/enroute-sh/enroute) - Programmable git infrastructure on top of object storage. Think turbopuffer for git. Open source alternative to Pierre (code.storage) and Cloudflare Artifacts.
 - [antgroup/agentic-ai-landscape](https://github.com/antgroup/agentic-ai-landscape) - Data driven agentic landscapes and insights. Produced by Ant Open Source and inclusionAI.
 - [Tencent/AI-Infra-Guard](https://github.com/Tencent/AI-Infra-Guard) - A full-stack AI Red Teaming platform securing AI ecosystems via Agent Scan, Skills Scan, MCP scan, AI Infra scan and LLM jailbreak evaluation.
@@ -3098,7 +3094,7 @@
 
 ## agentic-workflows 
 
-- [superplanehq/superplane](https://github.com/superplanehq/superplane) - Open source workflow engine for building and running your software factory.
+- [superplanehq/superplane](https://github.com/superplanehq/superplane) - Open Source automation engine for building your own software factory.
 - [marcus/sidecar](https://github.com/marcus/sidecar) - Use sidecar next to CLI agents for diffs, file trees, conversation history, and task management with td
 - [caipe-io/ai-platform-engineering](https://github.com/caipe-io/ai-platform-engineering) - CAIPE is an open-source AI platform for building, governing, and operating AI agents and agentic workflows
 
@@ -3157,7 +3153,7 @@
 - [itbench-hub/ITBench](https://github.com/itbench-hub/ITBench) - An open source benchmarking framework for IT automation
 - [InfraBen-ch/InfraBench](https://github.com/InfraBen-ch/InfraBench) - A benchmark for infrastructure agents.
 - [superloglabs/superlog](https://github.com/superloglabs/superlog) - Open-source observability tool that uses AI agents to self-heal your software
-- [opendataloader-project/opendataloader-pdf](https://github.com/opendataloader-project/opendataloader-pdf) - PDF Parser for AI-ready data. Automate PDF accessibility. Open-source.
+- [opendataloader-project/opendataloader-pdf](https://github.com/opendataloader-project/opendataloader-pdf) - PDF Parser for AI-ready data. Open-source.
 - [grafana/o11y-bench](https://github.com/grafana/o11y-bench) - Open benchmark on observability tasks built on Harbor
 - [hammadhaqqani/awesome-devops-ai](https://github.com/hammadhaqqani/awesome-devops-ai) - A curated list of 474 AI tools, agents, MCP servers, and resources for DevOps, SRE, and Platform Engineering — updated July 2026
 - [yizhiyanhua-ai/fireworks-tech-graph](https://github.com/yizhiyanhua-ai/fireworks-tech-graph) - Generate production-quality SVG+PNG technical diagrams from natural language. 7 styles, UML support, and AI/Agent workflow patterns.
@@ -3216,7 +3212,8 @@
 
 ## ai-agents 
 
-- [microsoft/FreeHand](https://github.com/microsoft/FreeHand) - An agent harness that leaves the decisions to the model: one bash tool, a ~200-word prompt, a context the model manages itself, and a meter for context, cost and time. Preset workflows help weaker mod
+- [warpdotdev/open-factory-spec](https://github.com/warpdotdev/open-factory-spec) - Open Factory Spec is an open, declarative specification for building software factories.
+- [microsoft/FreeHand](https://github.com/microsoft/FreeHand) - The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hold frontier ones back. Freehand keeps only one bash tool, a ~200-word prompt, a context the model manages itsel
 - [getcanyon-ai/canyon](https://github.com/getcanyon-ai/canyon) - Canyon reviews every deploy coding agents make, and runs the apps that pass.
 - [bitsinfra/gnomon](https://github.com/bitsinfra/gnomon) - Git for Postgres data, built for agents. Branch, diff, merge and undo inside PostgreSQL.
 - [pulyavin/agentic-sdlc](https://github.com/pulyavin/agentic-sdlc) - Бесплатная книга в картинках: как построить Agentic SDLC в своём репозитории — AGENTS.md, скиллы, MCP, тесты, CI, ревью и безопасность для ИИ-агентов
@@ -3250,7 +3247,7 @@
 - [FareedKhan-dev/all-agentic-architectures](https://github.com/FareedKhan-dev/all-agentic-architectures) - 35 production-grade agentic AI architectures (Reflexion, LATS, GraphRAG, MemGPT, Voyager, BrowserAgent, ...) — a Python library and runnable textbook with multi-provider LLM support and a 17-task benc
 - [aaif-goose/goose](https://github.com/aaif-goose/goose) - an open source, extensible AI agent that goes beyond code suggestions - install, execute, edit, and test with any LLM
 - [agent-next/agent-ready](https://github.com/agent-next/agent-ready) - Codebase readiness scoring for autonomous agents — measurable operability standards beyond instructions.
-- [superplanehq/superplane](https://github.com/superplanehq/superplane) - Open source workflow engine for building and running your software factory.
+- [superplanehq/superplane](https://github.com/superplanehq/superplane) - Open Source automation engine for building your own software factory.
 - [wshobson/agents](https://github.com/wshobson/agents) - Plugins, agents, skills, and commands for Claude Code, Codex CLI, Cursor, OpenCode, Antigravity CLI, GitHub Copilot, and Pi, written once in Markdown and adapted to each tool by generators with valida
 - [Jeffallan/claude-skills](https://github.com/Jeffallan/claude-skills) - 72 Specialized Skills for Full-Stack Developers. Transform Claude Code into your expert pair programmer.
 - [pulumi/agent-skills](https://github.com/pulumi/agent-skills) - Official Pulumi Agent Skills for writing, migrating, and operating infrastructure with AI coding agents
@@ -3276,7 +3273,7 @@
 - [getagentseal/codeburn](https://github.com/getagentseal/codeburn) - Free, local tool to track AI coding token usage and cost across 37 tools and agents (Claude Code, Cursor, Codex, Gemini and more), by model, project, and task. npx codeburn
 - [tirth8205/code-review-graph](https://github.com/tirth8205/code-review-graph) - Local-first code intelligence graph for MCP and CLI. Builds a persistent map of your codebase so AI coding tools read only what matters, with benchmarked context reductions on reviews and large-repo w
 - [rtk-ai/rtk](https://github.com/rtk-ai/rtk) - CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies
-- [superplanehq/superplane](https://github.com/superplanehq/superplane) - Open source workflow engine for building and running your software factory.
+- [superplanehq/superplane](https://github.com/superplanehq/superplane) - Open Source automation engine for building your own software factory.
 
 ## ai-coding-agent 
 
@@ -3370,9 +3367,13 @@
 
 - [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) - Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.
 
+## ai-slop 
+
+- [crruton/MAN](https://github.com/crruton/MAN) - MAN - My Anti-Neuroslop: a skill that finds and rewrites Russian AI slop
+
 ## ai-software-engineering 
 
-- [superplanehq/superplane](https://github.com/superplanehq/superplane) - Open source workflow engine for building and running your software factory.
+- [superplanehq/superplane](https://github.com/superplanehq/superplane) - Open Source automation engine for building your own software factory.
 
 ## ai-sre 
 
@@ -4756,7 +4757,7 @@
 
 ## bounding-box 
 
-- [opendataloader-project/opendataloader-pdf](https://github.com/opendataloader-project/opendataloader-pdf) - PDF Parser for AI-ready data. Automate PDF accessibility. Open-source.
+- [opendataloader-project/opendataloader-pdf](https://github.com/opendataloader-project/opendataloader-pdf) - PDF Parser for AI-ready data. Open-source.
 
 ## brainstorming 
 
@@ -4967,6 +4968,10 @@
 ## career-guide 
 
 - [VladislavEremeev/QA_bible](https://github.com/VladislavEremeev/QA_bible) - “Библия QA” - это обновляемая база знаний объемом 560+ страниц
+
+## case-studies 
+
+- [continuous-architecture/toolkit](https://github.com/continuous-architecture/toolkit) - Navigate Exponential Change with the Continuous Architecture toolkit , Built for Speed, ready to deploy.
 
 ## cc-by 
 
@@ -5369,6 +5374,7 @@
 
 ## claude-code 
 
+- [crruton/MAN](https://github.com/crruton/MAN) - MAN - My Anti-Neuroslop: a skill that finds and rewrites Russian AI slop
 - [enjiai/enji-guard-skills](https://github.com/enjiai/enji-guard-skills) - Agent skills for Enji Guard: turn audit findings into reviewed fixes in your own repository
 - [cortexapps/engrams](https://github.com/cortexapps/engrams) - AI software factory for the enterprise
 - [Enablement-Engineering/gobbler](https://github.com/Enablement-Engineering/gobbler) - The missing link between your content and AI. Convert YouTube, documents, web pages, and audio to structured markdown that LLMs can immediately reason about.
@@ -5420,6 +5426,7 @@
 
 ## claude-code-plugin 
 
+- [crruton/MAN](https://github.com/crruton/MAN) - MAN - My Anti-Neuroslop: a skill that finds and rewrites Russian AI slop
 - [ayghri/i-have-adhd](https://github.com/ayghri/i-have-adhd) - A skill to stop your coding agent from burying the answer. ADHD-friendly output.
 - [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) - Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.
 - [wshobson/agents](https://github.com/wshobson/agents) - Plugins, agents, skills, and commands for Claude Code, Codex CLI, Cursor, OpenCode, Antigravity CLI, GitHub Copilot, and Pi, written once in Markdown and adapted to each tool by generators with valida
@@ -5472,7 +5479,7 @@
 
 ## cli 
 
-- [microsoft/FreeHand](https://github.com/microsoft/FreeHand) - An agent harness that leaves the decisions to the model: one bash tool, a ~200-word prompt, a context the model manages itself, and a meter for context, cost and time. Preset workflows help weaker mod
+- [microsoft/FreeHand](https://github.com/microsoft/FreeHand) - The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hold frontier ones back. Freehand keeps only one bash tool, a ~200-word prompt, a context the model manages itsel
 - [Enablement-Engineering/gobbler](https://github.com/Enablement-Engineering/gobbler) - The missing link between your content and AI. Convert YouTube, documents, web pages, and audio to structured markdown that LLMs can immediately reason about.
 - [getagentseal/codeburn](https://github.com/getagentseal/codeburn) - Free, local tool to track AI coding token usage and cost across 37 tools and agents (Claude Code, Cursor, Codex, Gemini and more), by model, project, and task. npx codeburn
 - [yetidevworks/drydock](https://github.com/yetidevworks/drydock) - What's uncommitted, unpushed, and unreleased across every repo you own. A live TUI dashboard for a fleet of git repos.
@@ -5913,6 +5920,7 @@
 
 ## codex 
 
+- [crruton/MAN](https://github.com/crruton/MAN) - MAN - My Anti-Neuroslop: a skill that finds and rewrites Russian AI slop
 - [enjiai/enji-guard-skills](https://github.com/enjiai/enji-guard-skills) - Agent skills for Enji Guard: turn audit findings into reviewed fixes in your own repository
 - [cortexapps/engrams](https://github.com/cortexapps/engrams) - AI software factory for the enterprise
 - [getagentseal/codeburn](https://github.com/getagentseal/codeburn) - Free, local tool to track AI coding token usage and cost across 37 tools and agents (Claude Code, Cursor, Codex, Gemini and more), by model, project, and task. npx codeburn
@@ -5943,7 +5951,7 @@
 
 ## coding-agent 
 
-- [microsoft/FreeHand](https://github.com/microsoft/FreeHand) - An agent harness that leaves the decisions to the model: one bash tool, a ~200-word prompt, a context the model manages itself, and a meter for context, cost and time. Preset workflows help weaker mod
+- [microsoft/FreeHand](https://github.com/microsoft/FreeHand) - The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hold frontier ones back. Freehand keeps only one bash tool, a ~200-word prompt, a context the model manages itsel
 
 ## coding-agent-plugins 
 
@@ -5951,6 +5959,7 @@
 
 ## coding-agents 
 
+- [warpdotdev/open-factory-spec](https://github.com/warpdotdev/open-factory-spec) - Open Factory Spec is an open, declarative specification for building software factories.
 - [getcanyon-ai/canyon](https://github.com/getcanyon-ai/canyon) - Canyon reviews every deploy coding agents make, and runs the apps that pass.
 - [cortexapps/engrams](https://github.com/cortexapps/engrams) - AI software factory for the enterprise
 - [mkanat/skills](https://github.com/mkanat/skills) - Code-quality skills by Max Kanat-Alexander.
@@ -7487,6 +7496,7 @@
 
 ## developer-tools 
 
+- [warpdotdev/open-factory-spec](https://github.com/warpdotdev/open-factory-spec) - Open Factory Spec is an open, declarative specification for building software factories.
 - [agno-agi/agno](https://github.com/agno-agi/agno) - The self-managing agent platform
 - [getagentseal/codeburn](https://github.com/getagentseal/codeburn) - Free, local tool to track AI coding token usage and cost across 37 tools and agents (Claude Code, Cursor, Codex, Gemini and more), by model, project, and task. npx codeburn
 - [Lewickiy/github-social-agent](https://github.com/Lewickiy/github-social-agent) - Discover and connect with GitHub developers who actually match your stack — powered by social graph traversal, repository analysis, similarity scoring, ML followback prediction, and a modern analytics
@@ -7499,7 +7509,7 @@
 - [shano/awesome-backstage](https://github.com/shano/awesome-backstage) - 📋 A curated list of awesome Backstage resources!
 - [rtk-ai/rtk](https://github.com/rtk-ai/rtk) - CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies
 - [alirezarezvani/claude-skills](https://github.com/alirezarezvani/claude-skills) - 410 Claude Code skills & agent skills & plugins (120+ Agents, custom commands, 410+ skills, customizable references, scripts)for Claude Code, Codex, Gemini CLI, Cursor, and 8 more coding agents — engi
-- [superplanehq/superplane](https://github.com/superplanehq/superplane) - Open source workflow engine for building and running your software factory.
+- [superplanehq/superplane](https://github.com/superplanehq/superplane) - Open Source automation engine for building your own software factory.
 - [fall-out-bug/sdp](https://github.com/fall-out-bug/sdp) - Structured protocol for AI-assisted development. Discovery → Delivery → Evidence.
 - [OpenHands/OpenHands](https://github.com/OpenHands/OpenHands) - 🙌 OpenHands: AI-Driven Development
 - [kucherenko/jscpd](https://github.com/kucherenko/jscpd) - Copy/paste detector for source code. 220+ languages, Rust engine, SARIF/HTML/badge reporters, GitHub Action, MCP server for AI agents.
@@ -8068,7 +8078,7 @@
 
 ## document-parsing 
 
-- [opendataloader-project/opendataloader-pdf](https://github.com/opendataloader-project/opendataloader-pdf) - PDF Parser for AI-ready data. Automate PDF accessibility. Open-source.
+- [opendataloader-project/opendataloader-pdf](https://github.com/opendataloader-project/opendataloader-pdf) - PDF Parser for AI-ready data. Open-source.
 
 ## document-processing 
 
@@ -8295,6 +8305,10 @@
 
 - [monora/rgl](https://github.com/monora/rgl) - RGL is a framework for graph data structures and algorithms in Ruby.
 
+## editing 
+
+- [crruton/MAN](https://github.com/crruton/MAN) - MAN - My Anti-Neuroslop: a skill that finds and rewrites Russian AI slop
+
 ## editor 
 
 - [mark-when/antemeridiem](https://github.com/mark-when/antemeridiem) - Ante Meridiem - markwhen and markdown editor
@@ -8437,7 +8451,7 @@
 
 ## encoder 
 
-- [WWBN/AVideo](https://github.com/WWBN/AVideo) - Create Your Own Broadcast Network With AVideo Platform Open-Source. OAVP OVP
+- [WWBN/AVideo](https://github.com/WWBN/AVideo) - Self-hosted video platform for VOD, live streaming and monetization. PHP/MySQL backend, APIs, plugins and FFmpeg encoding integrations.
 
 ## encryption 
 
@@ -8810,6 +8824,10 @@
 - [community/community](https://github.com/community/community) - Public feedback discussions for: GitHub Mobile, GitHub Discussions, GitHub Codespaces, GitHub Sponsors, GitHub Issues and more!
 - [forem/forem](https://github.com/forem/forem) - For empowering community 🌱
 
+## ffmpeg 
+
+- [WWBN/AVideo](https://github.com/WWBN/AVideo) - Self-hosted video platform for VOD, live streaming and monetization. PHP/MySQL backend, APIs, plugins and FFmpeg encoding integrations.
+
 ## fig 
 
 - [withfig/autocomplete](https://github.com/withfig/autocomplete) - IDE-style autocomplete for your existing terminal & shell
@@ -9022,7 +9040,7 @@
 ## free 
 
 - [MariaLetta/free-gophers-pack](https://github.com/MariaLetta/free-gophers-pack) - ✨ This pack of 100+ gopher pictures and elements will help you to build own design of almost anything related to Go Programming Language: presentations, posts in blogs or social media, courses, videos
-- [WWBN/AVideo](https://github.com/WWBN/AVideo) - Create Your Own Broadcast Network With AVideo Platform Open-Source. OAVP OVP
+- [WWBN/AVideo](https://github.com/WWBN/AVideo) - Self-hosted video platform for VOD, live streaming and monetization. PHP/MySQL backend, APIs, plugins and FFmpeg encoding integrations.
 - [le0pard/postgresql_book](https://github.com/le0pard/postgresql_book) - Book about PostgreSQL (russian)
 
 ## free-for-developers 
@@ -9031,7 +9049,7 @@
 
 ## free-software 
 
-- [WWBN/AVideo](https://github.com/WWBN/AVideo) - Create Your Own Broadcast Network With AVideo Platform Open-Source. OAVP OVP
+- [WWBN/AVideo](https://github.com/WWBN/AVideo) - Self-hosted video platform for VOD, live streaming and monetization. PHP/MySQL backend, APIs, plugins and FFmpeg encoding integrations.
 - [awesome-selfhosted/awesome-selfhosted](https://github.com/awesome-selfhosted/awesome-selfhosted) - A list of Free Software network services and web applications which can be hosted on your own servers
 
 ## freebsd 
@@ -9582,7 +9600,7 @@
 - [TwiN/gatus](https://github.com/TwiN/gatus) - Automated developer-oriented status page with alerting and incident support
 - [minamijoyo/hcledit](https://github.com/minamijoyo/hcledit) - A command line editor for HCL
 - [git-pkgs/git-pkgs](https://github.com/git-pkgs/git-pkgs) - A git subcommand for analyzing package/dependency usage in git repositories over time
-- [superplanehq/superplane](https://github.com/superplanehq/superplane) - Open source workflow engine for building and running your software factory.
+- [superplanehq/superplane](https://github.com/superplanehq/superplane) - Open Source automation engine for building your own software factory.
 - [ramonvermeulen/whosthere](https://github.com/ramonvermeulen/whosthere) - Local Area Network discovery tool with an interactive Terminal User Interface (TUI) written in Go.  Discover, explore, and understand your LAN in an intuitive way. Knock Knock.. who's there? 🚪
 - [pranshuparmar/witr](https://github.com/pranshuparmar/witr) - Why is this running? Trace any process, port, container, or file back to what started it - CLI + TUI.
 - [wait4x/wait4x](https://github.com/wait4x/wait4x) - Wait4X allows you to wait for a port or a service to enter the requested state.
@@ -10483,6 +10501,7 @@
 
 ## hls 
 
+- [WWBN/AVideo](https://github.com/WWBN/AVideo) - Self-hosted video platform for VOD, live streaming and monetization. PHP/MySQL backend, APIs, plugins and FFmpeg encoding integrations.
 - [clappr/clappr](https://github.com/clappr/clappr) - An extensible, plugin-oriented, HTML5-first media player for the web
 
 ## hnsw 
@@ -10542,7 +10561,7 @@
 ## html 
 
 - [kepano/defuddle](https://github.com/kepano/defuddle) - Get the main content of any page as Markdown.
-- [opendataloader-project/opendataloader-pdf](https://github.com/opendataloader-project/opendataloader-pdf) - PDF Parser for AI-ready data. Automate PDF accessibility. Open-source.
+- [opendataloader-project/opendataloader-pdf](https://github.com/opendataloader-project/opendataloader-pdf) - PDF Parser for AI-ready data. Open-source.
 - [AOEpeople/aoe_technology_radar](https://github.com/AOEpeople/aoe_technology_radar) - Create your own Technology Radar: A static site generator for a full featured Technology Radar. Features: Quadrants, Rings, Dashboard, Radar Visualization, Item History, Search etc..
 - [olton/metroui](https://github.com/olton/metroui) - A progressive front-end framework for creating high-performance responsive reactive web applications!
 
@@ -11164,6 +11183,7 @@
 ## java 
 
 - [checkstyle/checkstyle](https://github.com/checkstyle/checkstyle) - Checkstyle is a development tool to help programmers write Java code that adheres to a coding standard. By default it supports the Google Java Style Guide and Sun Code Conventions, but is highly confi
+- [opendataloader-project/opendataloader-pdf](https://github.com/opendataloader-project/opendataloader-pdf) - PDF Parser for AI-ready data. Open-source.
 - [DXHeroes/dx-scanner](https://github.com/DXHeroes/dx-scanner) - CLI tool that allows you to measure quality of a team work and an app based on your source code.
 - [openrewrite/rewrite](https://github.com/openrewrite/rewrite) - Automated mass refactoring of source code.
 - [apple/pkl](https://github.com/apple/pkl) - A configuration as code language with rich validation and tooling.
@@ -11284,7 +11304,7 @@
 
 ## json 
 
-- [opendataloader-project/opendataloader-pdf](https://github.com/opendataloader-project/opendataloader-pdf) - PDF Parser for AI-ready data. Automate PDF accessibility. Open-source.
+- [opendataloader-project/opendataloader-pdf](https://github.com/opendataloader-project/opendataloader-pdf) - PDF Parser for AI-ready data. Open-source.
 - [hotheadhacker/no-as-a-service](https://github.com/hotheadhacker/no-as-a-service) - No-as-a-Service (NaaS) is a simple API that returns a random rejection reason. Use it when you need a realistic excuse, a fun “no,” or want to simulate being turned down in style.
 - [kantord/headson](https://github.com/kantord/headson) - head/tail for structured data - summarize/preview JSON/YAML and source code
 - [kvendingoldo/ordnung](https://github.com/kvendingoldo/ordnung) - Sorting YAML and JSON files
@@ -12122,6 +12142,7 @@
 - [superloglabs/superlog](https://github.com/superloglabs/superlog) - Open-source observability tool that uses AI agents to self-heal your software
 - [openeverest/openeverest](https://github.com/openeverest/openeverest) - OpenEverest is an open-source platform for automated database, storage and LLMs provisioning and management. It supports multiple technologies and can be hosted on any Kubernetes infrastructure, in th
 - [blader/humanizer](https://github.com/blader/humanizer) - Agent skill that removes signs of AI-generated writing from text
+- [opendataloader-project/opendataloader-pdf](https://github.com/opendataloader-project/opendataloader-pdf) - PDF Parser for AI-ready data. Open-source.
 - [grafana/o11y-bench](https://github.com/grafana/o11y-bench) - Open benchmark on observability tasks built on Harbor
 - [agamm/awesome-ai-sre](https://github.com/agamm/awesome-ai-sre) - A curated list of 100+ AI-powered tools, platforms, and resources for Site Reliability Engineering (SRE) — agents, incident management, observability, AIOps, chaos engineering, and more.
 - [hammadhaqqani/awesome-devops-ai](https://github.com/hammadhaqqani/awesome-devops-ai) - A curated list of 474 AI tools, agents, MCP servers, and resources for DevOps, SRE, and Platform Engineering — updated July 2026
@@ -12151,7 +12172,7 @@
 
 ## llm-agents 
 
-- [microsoft/FreeHand](https://github.com/microsoft/FreeHand) - An agent harness that leaves the decisions to the model: one bash tool, a ~200-word prompt, a context the model manages itself, and a meter for context, cost and time. Preset workflows help weaker mod
+- [microsoft/FreeHand](https://github.com/microsoft/FreeHand) - The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hold frontier ones back. Freehand keeps only one bash tool, a ~200-word prompt, a context the model manages itsel
 - [Continuum-AI-Corp/OrcaReplay](https://github.com/Continuum-AI-Corp/OrcaReplay) - OrcaReplay — Time travel for AI agents. Record, replay, fork, and debug any agent run with any model. Built by the OrcaRouter.ai team.
 - [brettkromkamp/awesome-knowledge-management](https://github.com/brettkromkamp/awesome-knowledge-management) - A curated list of amazingly awesome articles, people, applications, software libraries and projects related to the knowledge management space
 
@@ -12523,7 +12544,7 @@
 - [Enablement-Engineering/gobbler](https://github.com/Enablement-Engineering/gobbler) - The missing link between your content and AI. Convert YouTube, documents, web pages, and audio to structured markdown that LLMs can immediately reason about.
 - [only-cli/oc](https://github.com/only-cli/oc) - Turn any website into a compact CLI tailored for AI agents. Browse the web in hundreds of tokens, not tens of thousands.
 - [kepano/defuddle](https://github.com/kepano/defuddle) - Get the main content of any page as Markdown.
-- [opendataloader-project/opendataloader-pdf](https://github.com/opendataloader-project/opendataloader-pdf) - PDF Parser for AI-ready data. Automate PDF accessibility. Open-source.
+- [opendataloader-project/opendataloader-pdf](https://github.com/opendataloader-project/opendataloader-pdf) - PDF Parser for AI-ready data. Open-source.
 - [obsidianmd/obsidian-skills](https://github.com/obsidianmd/obsidian-skills) - Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.
 - [microsoft/markitdown](https://github.com/microsoft/markitdown) - Python tool for converting files and office documents to Markdown.
 - [iwe-org/iwe](https://github.com/iwe-org/iwe) - Markdown knowledge graph — LSP for your editor, CLI + MCP memory for your AI agents
@@ -12655,19 +12676,19 @@
 
 ## media 
 
-- [WWBN/AVideo](https://github.com/WWBN/AVideo) - Create Your Own Broadcast Network With AVideo Platform Open-Source. OAVP OVP
+- [WWBN/AVideo](https://github.com/WWBN/AVideo) - Self-hosted video platform for VOD, live streaming and monetization. PHP/MySQL backend, APIs, plugins and FFmpeg encoding integrations.
 
 ## media-player 
 
-- [WWBN/AVideo](https://github.com/WWBN/AVideo) - Create Your Own Broadcast Network With AVideo Platform Open-Source. OAVP OVP
+- [WWBN/AVideo](https://github.com/WWBN/AVideo) - Self-hosted video platform for VOD, live streaming and monetization. PHP/MySQL backend, APIs, plugins and FFmpeg encoding integrations.
 
 ## media-server 
 
-- [WWBN/AVideo](https://github.com/WWBN/AVideo) - Create Your Own Broadcast Network With AVideo Platform Open-Source. OAVP OVP
+- [WWBN/AVideo](https://github.com/WWBN/AVideo) - Self-hosted video platform for VOD, live streaming and monetization. PHP/MySQL backend, APIs, plugins and FFmpeg encoding integrations.
 
 ## mediamanager 
 
-- [WWBN/AVideo](https://github.com/WWBN/AVideo) - Create Your Own Broadcast Network With AVideo Platform Open-Source. OAVP OVP
+- [WWBN/AVideo](https://github.com/WWBN/AVideo) - Self-hosted video platform for VOD, live streaming and monetization. PHP/MySQL backend, APIs, plugins and FFmpeg encoding integrations.
 
 ## meeting 
 
@@ -13224,6 +13245,7 @@
 - [k1LoW/tbls](https://github.com/k1LoW/tbls) - tbls is a CI-Friendly tool to document a database, written in Go.
 - [metabase/metabase](https://github.com/metabase/metabase) - The easy-to-use open source Business Intelligence and Embedded Analytics tool that lets everyone work with data :bar_chart:
 - [linkedin/school-of-sre](https://github.com/linkedin/school-of-sre) - At LinkedIn, we are using this curriculum for onboarding our entry-level talents into the SRE role.
+- [WWBN/AVideo](https://github.com/WWBN/AVideo) - Self-hosted video platform for VOD, live streaming and monetization. PHP/MySQL backend, APIs, plugins and FFmpeg encoding integrations.
 - [openark/orchestrator](https://github.com/openark/orchestrator) - MySQL replication topology management and HA
 - [flippercloud/flipper](https://github.com/flippercloud/flipper) - 🐬 Beautiful, performant feature flags for Ruby.
 - [netdata/netdata](https://github.com/netdata/netdata) - Full-stack observability · Metrics · Logs · Traces · Flows · Topology · Infrastructure · APM · NPM · DBM · RUM · Synthetics · Cloud · AI SRE · OpenTelemetry · SNMP · NetFlow/IPFIX/sFlow · IPMI · Redfi
@@ -13669,12 +13691,8 @@
 
 ## ocr 
 
-- [opendataloader-project/opendataloader-pdf](https://github.com/opendataloader-project/opendataloader-pdf) - PDF Parser for AI-ready data. Automate PDF accessibility. Open-source.
+- [opendataloader-project/opendataloader-pdf](https://github.com/opendataloader-project/opendataloader-pdf) - PDF Parser for AI-ready data. Open-source.
 - [scambier/obsidian-omnisearch](https://github.com/scambier/obsidian-omnisearch) - A search engine that "just works" for Obsidian.
-
-## ocr-recognition 
-
-- [opendataloader-project/opendataloader-pdf](https://github.com/opendataloader-project/opendataloader-pdf) - PDF Parser for AI-ready data. Automate PDF accessibility. Open-source.
 
 ## offline-capable 
 
@@ -13819,7 +13837,7 @@
 - [RunaCapital/awesome-oss-alternatives](https://github.com/RunaCapital/awesome-oss-alternatives) - Awesome list of open-source startup alternatives to well-known SaaS products 🚀
 - [InnerSourceCommons/InnerSourcePatterns](https://github.com/InnerSourceCommons/InnerSourcePatterns) - These patterns document how to apply open source principles and practices for software development within the confines of an organization - aka InnerSource.
 - [ossf/best-practices-badge](https://github.com/ossf/best-practices-badge) - 🏆Open Source Security Foundation (OpenSSF) Best Practices Badge (formerly Core Infrastructure Initiative (CII) Best Practices Badge)
-- [WWBN/AVideo](https://github.com/WWBN/AVideo) - Create Your Own Broadcast Network With AVideo Platform Open-Source. OAVP OVP
+- [WWBN/AVideo](https://github.com/WWBN/AVideo) - Self-hosted video platform for VOD, live streaming and monetization. PHP/MySQL backend, APIs, plugins and FFmpeg encoding integrations.
 - [le0pard/postgresql_book](https://github.com/le0pard/postgresql_book) - Book about PostgreSQL (russian)
 
 ## open-source-licensing 
@@ -13912,6 +13930,7 @@
 
 ## opencode 
 
+- [crruton/MAN](https://github.com/crruton/MAN) - MAN - My Anti-Neuroslop: a skill that finds and rewrites Russian AI slop
 - [obsidianmd/obsidian-skills](https://github.com/obsidianmd/obsidian-skills) - Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.
 - [agent-next/agent-ready](https://github.com/agent-next/agent-ready) - Codebase readiness scoring for autonomous agents — measurable operability standards beyond instructions.
 - [wshobson/agents](https://github.com/wshobson/agents) - Plugins, agents, skills, and commands for Claude Code, Codex CLI, Cursor, OpenCode, Antigravity CLI, GitHub Copilot, and Pi, written once in Markdown and adapted to each tool by generators with valida
@@ -13940,7 +13959,7 @@
 - [komodorio/validkube](https://github.com/komodorio/validkube) - ValidKube combines the best open-source tools to help ensure Kubernetes YAML best practices, hygiene & security.
 - [roshan8/slo-tracker](https://github.com/roshan8/slo-tracker) - A tool to track SLA, SLO and Error budgets
 - [archerysec/archerysec](https://github.com/archerysec/archerysec) - ASOC, ASPM, DevSecOps, Vulnerability Management Using ArcherySec.
-- [WWBN/AVideo](https://github.com/WWBN/AVideo) - Create Your Own Broadcast Network With AVideo Platform Open-Source. OAVP OVP
+- [WWBN/AVideo](https://github.com/WWBN/AVideo) - Self-hosted video platform for VOD, live streaming and monetization. PHP/MySQL backend, APIs, plugins and FFmpeg encoding integrations.
 - [thoughtworks/build-your-own-radar](https://github.com/thoughtworks/build-your-own-radar) - A library that generates an interactive radar, inspired by https://thoughtworks.com/radar/.
 
 ## openspec 
@@ -15226,7 +15245,7 @@
 
 ## pdf 
 
-- [opendataloader-project/opendataloader-pdf](https://github.com/opendataloader-project/opendataloader-pdf) - PDF Parser for AI-ready data. Automate PDF accessibility. Open-source.
+- [opendataloader-project/opendataloader-pdf](https://github.com/opendataloader-project/opendataloader-pdf) - PDF Parser for AI-ready data. Open-source.
 - [microsoft/markitdown](https://github.com/microsoft/markitdown) - Python tool for converting files and office documents to Markdown.
 - [scambier/obsidian-omnisearch](https://github.com/scambier/obsidian-omnisearch) - A search engine that "just works" for Obsidian.
 - [elias-sundqvist/obsidian-annotator](https://github.com/elias-sundqvist/obsidian-annotator) - A plugin for reading and annotating PDFs and EPUBs in obsidian.
@@ -15239,15 +15258,15 @@
 ## pdf-converter 
 
 - [Enablement-Engineering/gobbler](https://github.com/Enablement-Engineering/gobbler) - The missing link between your content and AI. Convert YouTube, documents, web pages, and audio to structured markdown that LLMs can immediately reason about.
-- [opendataloader-project/opendataloader-pdf](https://github.com/opendataloader-project/opendataloader-pdf) - PDF Parser for AI-ready data. Automate PDF accessibility. Open-source.
+- [opendataloader-project/opendataloader-pdf](https://github.com/opendataloader-project/opendataloader-pdf) - PDF Parser for AI-ready data. Open-source.
 
 ## pdf-extraction 
 
-- [opendataloader-project/opendataloader-pdf](https://github.com/opendataloader-project/opendataloader-pdf) - PDF Parser for AI-ready data. Automate PDF accessibility. Open-source.
+- [opendataloader-project/opendataloader-pdf](https://github.com/opendataloader-project/opendataloader-pdf) - PDF Parser for AI-ready data. Open-source.
 
 ## pdf-parser 
 
-- [opendataloader-project/opendataloader-pdf](https://github.com/opendataloader-project/opendataloader-pdf) - PDF Parser for AI-ready data. Automate PDF accessibility. Open-source.
+- [opendataloader-project/opendataloader-pdf](https://github.com/opendataloader-project/opendataloader-pdf) - PDF Parser for AI-ready data. Open-source.
 
 ## pdf-to-markdown 
 
@@ -15362,6 +15381,7 @@
 - [DenverCoder1/github-readme-streak-stats](https://github.com/DenverCoder1/github-readme-streak-stats) - 🔥 Stay motivated and show off your contribution streak! 🌟 Display your total contributions, current streak, and longest streak on your GitHub profile README
 - [unacms/UNA](https://github.com/unacms/UNA) - UNA Community Management System
 - [LimeSurvey/LimeSurvey](https://github.com/LimeSurvey/LimeSurvey) - 🔥 LimeSurvey – A powerful, open-source survey platform. A free alternative to SurveyMonkey, Typeform, Qualtrics, and Google Forms, making it simple to create online surveys and forms with unmatched fl
+- [WWBN/AVideo](https://github.com/WWBN/AVideo) - Self-hosted video platform for VOD, live streaming and monetization. PHP/MySQL backend, APIs, plugins and FFmpeg encoding integrations.
 - [monicahq/monica](https://github.com/monicahq/monica) - Personal CRM and backend for your agents. Remember everything about your friends, family and business relationships.
 - [cachethq/cachet](https://github.com/cachethq/cachet) - 🚦 Cachet, the open source, self-hosted status page system.
 - [forkcms/forkcms](https://github.com/forkcms/forkcms) - Fork is an easy to use open source CMS using Symfony Components.
@@ -16111,6 +16131,7 @@
 - [semantica-agi/semantica](https://github.com/semantica-agi/semantica) - Graph-Native Semantic Layer for Trustworthy Enterprise AI
 - [microsoft/agent-governance-toolkit](https://github.com/microsoft/agent-governance-toolkit) - AI Agent Governance Toolkit — Policy enforcement, zero-trust identity, execution sandboxing, and reliability engineering for autonomous AI agents. Covers 10/10 OWASP Agentic Top 10.
 - [MatthewReid854/reliability](https://github.com/MatthewReid854/reliability) - Reliability engineering toolkit for Python - https://reliability.readthedocs.io/en/latest/
+- [opendataloader-project/opendataloader-pdf](https://github.com/opendataloader-project/opendataloader-pdf) - PDF Parser for AI-ready data. Open-source.
 - [tirth8205/code-review-graph](https://github.com/tirth8205/code-review-graph) - Local-first code intelligence graph for MCP and CLI. Builds a persistent map of your codebase so AI coding tools read only what matters, with benchmarked context reductions on reviews and large-repo w
 - [github-community-projects/issue-metrics](https://github.com/github-community-projects/issue-metrics) - Gather metrics on issues/prs/discussions such as time to first response, count of issues opened, closed, etc.
 - [kantord/headson](https://github.com/kantord/headson) - head/tail for structured data - summarize/preview JSON/YAML and source code
@@ -16279,7 +16300,7 @@
 ## rag 
 
 - [virgiliojr94/book-to-skill](https://github.com/virgiliojr94/book-to-skill) - Turn books and documents into structured, on-demand Agent Skills — ready to study, reference, and apply knowledge across AI agents.
-- [opendataloader-project/opendataloader-pdf](https://github.com/opendataloader-project/opendataloader-pdf) - PDF Parser for AI-ready data. Automate PDF accessibility. Open-source.
+- [opendataloader-project/opendataloader-pdf](https://github.com/opendataloader-project/opendataloader-pdf) - PDF Parser for AI-ready data. Open-source.
 - [humanlayer/12-factor-agents](https://github.com/humanlayer/12-factor-agents) - What are the principles we can use to build LLM-powered software that is actually good enough to put in the hands of production customers?
 - [open-webui/open-webui](https://github.com/open-webui/open-webui) - User-friendly AI Interface (Supports Ollama, OpenAI API, ...)
 - [dair-ai/Prompt-Engineering-Guide](https://github.com/dair-ai/Prompt-Engineering-Guide) - 🐙 Guides, papers, lessons, notebooks and resources for prompt engineering, context engineering, RAG, and AI Agents.
@@ -16344,7 +16365,7 @@
 - [aenix-io/aeman](https://github.com/aenix-io/aeman) - A short-term planning system for engineering teams — keep engineers focused, run daily sprints, and track unplanned work. Built on GitHub Projects v2 (no database of its own): one Go binary with an em
 - [superloglabs/superlog](https://github.com/superloglabs/superlog) - Open-source observability tool that uses AI agents to self-heal your software
 - [millionco/react-doctor](https://github.com/millionco/react-doctor) - Your agent writes bad React. This catches it
-- [superplanehq/superplane](https://github.com/superplanehq/superplane) - Open source workflow engine for building and running your software factory.
+- [superplanehq/superplane](https://github.com/superplanehq/superplane) - Open Source automation engine for building your own software factory.
 - [AOEpeople/aoe_technology_radar](https://github.com/AOEpeople/aoe_technology_radar) - Create your own Technology Radar: A static site generator for a full featured Technology Radar. Features: Quadrants, Rings, Dashboard, Radar Visualization, Item History, Search etc..
 - [twentyhq/twenty](https://github.com/twentyhq/twenty) - The open alternative to Salesforce, designed for AI.
 - [bbc/simorgh](https://github.com/bbc/simorgh) - The BBC's Open Source Web Application. Contributions welcome! Used on some of our biggest websites, e.g.
@@ -16887,6 +16908,10 @@
 
 - [kevinmehall/rtlsdr-433m-sensor](https://github.com/kevinmehall/rtlsdr-433m-sensor) - Decoder for Oregon Scientific v1 protocol wireless temperature sensors with RTL-SDR and GNU Radio.
 
+## rtmp 
+
+- [WWBN/AVideo](https://github.com/WWBN/AVideo) - Self-hosted video platform for VOD, live streaming and monetization. PHP/MySQL backend, APIs, plugins and FFmpeg encoding integrations.
+
 ## rubocop 
 
 - [chef/cookstyle](https://github.com/chef/cookstyle) - A linting tool that helps you to write better Chef Infra cookbooks and InSpec profiles by detecting and automatically correcting style, syntax, and logic mistakes in your code.
@@ -16984,6 +17009,7 @@
 
 ## russian 
 
+- [crruton/MAN](https://github.com/crruton/MAN) - MAN - My Anti-Neuroslop: a skill that finds and rewrites Russian AI slop
 - [ai-forever/ru-gpts](https://github.com/ai-forever/ru-gpts) - Russian GPT3 models.
 - [teterkin/Agile-manifesto-in-ArchiMate](https://github.com/teterkin/Agile-manifesto-in-ArchiMate) - Agile Manifesto in ArchiMate
 - [VladislavEremeev/QA_bible](https://github.com/VladislavEremeev/QA_bible) - “Библия QA” - это обновляемая база знаний объемом 560+ страниц
@@ -17452,7 +17478,7 @@
 - [TwiN/gatus](https://github.com/TwiN/gatus) - Automated developer-oriented status page with alerting and incident support
 - [mattrobinsonsre/terrapod](https://github.com/mattrobinsonsre/terrapod) - Self-hosted, open-source platform for OpenTofu, Terraform, Pulumi and Ansible — a Terraform Enterprise and Ansible Tower replacement, with Terragrunt support, OPA policy-as-code and label-based RBAC.
 - [skyhook-io/radar](https://github.com/skyhook-io/radar) - The missing open-source Kubernetes UI with a built-in MCP server for AI agents. See what's broken, why, and what changed. Issues, Topology, event timeline, Helm, GitOps, live service traffic, and clus
-- [superplanehq/superplane](https://github.com/superplanehq/superplane) - Open source workflow engine for building and running your software factory.
+- [superplanehq/superplane](https://github.com/superplanehq/superplane) - Open Source automation engine for building your own software factory.
 - [lissy93/networking-toolbox](https://github.com/lissy93/networking-toolbox) - 🛜 100+ offline-first networking tools and utilities
 - [open-webui/open-webui](https://github.com/open-webui/open-webui) - User-friendly AI Interface (Supports Ollama, OpenAI API, ...)
 - [knadh/listmonk](https://github.com/knadh/listmonk) - High performance, self-hosted, newsletter and mailing list manager with a modern dashboard. Single binary app.
@@ -17465,6 +17491,7 @@
 - [khoj-ai/khoj](https://github.com/khoj-ai/khoj) - Your AI second brain. Self-hostable. Get answers from the web or your docs. Build custom agents, schedule automations, do deep research. Turn any online or local LLM into your personal, autonomous AI 
 - [sturdy-dev/sturdy](https://github.com/sturdy-dev/sturdy) - 🐥 Sturdy is an open-source, real-time, version control platform for startups (https://getsturdy.com)
 - [SigNoz/signoz](https://github.com/SigNoz/signoz) - SigNoz is an open-source, OpenTelemetry-native observability platform for your team and their AI agents. Get logs, metrics, and traces in one tool with features like APM, distributed tracing, log mana
+- [WWBN/AVideo](https://github.com/WWBN/AVideo) - Self-hosted video platform for VOD, live streaming and monetization. PHP/MySQL backend, APIs, plugins and FFmpeg encoding integrations.
 - [ClickHouse/ClickHouse](https://github.com/ClickHouse/ClickHouse) - ClickHouse® is a real-time analytics database management system
 - [netdata/netdata](https://github.com/netdata/netdata) - Full-stack observability · Metrics · Logs · Traces · Flows · Topology · Infrastructure · APM · NPM · DBM · RUM · Synthetics · Cloud · AI SRE · OpenTelemetry · SNMP · NetFlow/IPFIX/sFlow · IPMI · Redfi
 - [awesome-selfhosted/awesome-selfhosted](https://github.com/awesome-selfhosted/awesome-selfhosted) - A list of Free Software network services and web applications which can be hosted on your own servers
@@ -17732,6 +17759,7 @@
 
 ## skills 
 
+- [crruton/MAN](https://github.com/crruton/MAN) - MAN - My Anti-Neuroslop: a skill that finds and rewrites Russian AI slop
 - [iflytek/skillhub](https://github.com/iflytek/skillhub) - Self-hosted, open-source agent skill registry for enterprises. Publish & version skill packages, govern with RBAC and audit logs, deploy   on-premise with Docker or Kubernetes.
 - [google/skills](https://github.com/google/skills) - Agent Skills for Google products and technologies
 - [superloglabs/superlog](https://github.com/superloglabs/superlog) - Open-source observability tool that uses AI agents to self-heal your software
@@ -17933,8 +17961,9 @@
 
 ## software-factory 
 
+- [warpdotdev/open-factory-spec](https://github.com/warpdotdev/open-factory-spec) - Open Factory Spec is an open, declarative specification for building software factories.
 - [cortexapps/engrams](https://github.com/cortexapps/engrams) - AI software factory for the enterprise
-- [superplanehq/superplane](https://github.com/superplanehq/superplane) - Open source workflow engine for building and running your software factory.
+- [superplanehq/superplane](https://github.com/superplanehq/superplane) - Open Source automation engine for building your own software factory.
 - [chainloop-dev/chainloop](https://github.com/chainloop-dev/chainloop) - Agentic SDLC infrastructure. Define guardrails. Collect signals. Enforce continuously. Signed records of what your AI coding agents and CI/CD pipelines did, checked against policies as code, with the 
 
 ## software-quality 
@@ -18330,18 +18359,6 @@
 
 - [cyanheads/obsidian-mcp-server](https://github.com/cyanheads/obsidian-mcp-server) - Read, write, search, and surgically edit Obsidian vault notes, tags, and frontmatter via MCP. STDIO or Streamable HTTP.
 
-## streamer 
-
-- [WWBN/AVideo](https://github.com/WWBN/AVideo) - Create Your Own Broadcast Network With AVideo Platform Open-Source. OAVP OVP
-
-## streamer-site 
-
-- [WWBN/AVideo](https://github.com/WWBN/AVideo) - Create Your Own Broadcast Network With AVideo Platform Open-Source. OAVP OVP
-
-## streamer-tool 
-
-- [WWBN/AVideo](https://github.com/WWBN/AVideo) - Create Your Own Broadcast Network With AVideo Platform Open-Source. OAVP OVP
-
 ## streaming 
 
 - [memgraph/memgraph](https://github.com/memgraph/memgraph) - High-performance open-source in-memory graph database for GraphRAG, AI memory, agentic AI, and real-time graph analytics. Cypher-compatible, built in C++.
@@ -18639,10 +18656,6 @@
 ## t3-stack 
 
 - [calcom/cal.diy](https://github.com/calcom/cal.diy) - Scheduling infrastructure for absolutely everyone.
-
-## tables 
-
-- [opendataloader-project/opendataloader-pdf](https://github.com/opendataloader-project/opendataloader-pdf) - PDF Parser for AI-ready data. Automate PDF accessibility. Open-source.
 
 ## tabletop 
 
@@ -19090,6 +19103,10 @@
 ## tex 
 
 - [le0pard/postgresql_book](https://github.com/le0pard/postgresql_book) - Book about PostgreSQL (russian)
+
+## text-analysis 
+
+- [crruton/MAN](https://github.com/crruton/MAN) - MAN - My Anti-Neuroslop: a skill that finds and rewrites Russian AI slop
 
 ## text-generation 
 
@@ -19787,21 +19804,15 @@
 ## video 
 
 - [jtprogru/youtube-channels](https://github.com/jtprogru/youtube-channels) - A selection of IT-related YouTube channels I watch
-- [WWBN/AVideo](https://github.com/WWBN/AVideo) - Create Your Own Broadcast Network With AVideo Platform Open-Source. OAVP OVP
 - [clappr/clappr](https://github.com/clappr/clappr) - An extensible, plugin-oriented, HTML5-first media player for the web
 
 ## video-player 
 
-- [WWBN/AVideo](https://github.com/WWBN/AVideo) - Create Your Own Broadcast Network With AVideo Platform Open-Source. OAVP OVP
 - [clappr/clappr](https://github.com/clappr/clappr) - An extensible, plugin-oriented, HTML5-first media player for the web
-
-## video-sharing 
-
-- [WWBN/AVideo](https://github.com/WWBN/AVideo) - Create Your Own Broadcast Network With AVideo Platform Open-Source. OAVP OVP
 
 ## video-streaming 
 
-- [WWBN/AVideo](https://github.com/WWBN/AVideo) - Create Your Own Broadcast Network With AVideo Platform Open-Source. OAVP OVP
+- [WWBN/AVideo](https://github.com/WWBN/AVideo) - Self-hosted video platform for VOD, live streaming and monetization. PHP/MySQL backend, APIs, plugins and FFmpeg encoding integrations.
 
 ## videos 
 
@@ -20106,6 +20117,10 @@
 
 - [sitespeedio/sitespeed.io](https://github.com/sitespeedio/sitespeed.io) - sitespeed.io is an open-source tool for comprehensive web performance analysis, enabling you to test, monitor, and optimize your website’s speed using real browsers in various environments.
 
+## webrtc 
+
+- [WWBN/AVideo](https://github.com/WWBN/AVideo) - Self-hosted video platform for VOD, live streaming and monetization. PHP/MySQL backend, APIs, plugins and FFmpeg encoding integrations.
+
 ## website 
 
 - [express42/devopschecklist.ru](https://github.com/express42/devopschecklist.ru) - Devopschecklist russian mirror
@@ -20195,7 +20210,7 @@
 ## workflow-automation 
 
 - [paperclipai/paperclip](https://github.com/paperclipai/paperclip) - The open-source app everyone uses to manage agents at work
-- [superplanehq/superplane](https://github.com/superplanehq/superplane) - Open source workflow engine for building and running your software factory.
+- [superplanehq/superplane](https://github.com/superplanehq/superplane) - Open Source automation engine for building your own software factory.
 - [caipe-io/ai-platform-engineering](https://github.com/caipe-io/ai-platform-engineering) - CAIPE is an open-source AI platform for building, governing, and operating AI agents and agentic workflows
 - [keephq/keep](https://github.com/keephq/keep) - The open-source AIOps and alert management platform
 
@@ -20225,6 +20240,7 @@
 
 ## writing 
 
+- [crruton/MAN](https://github.com/crruton/MAN) - MAN - My Anti-Neuroslop: a skill that finds and rewrites Russian AI slop
 - [X-PLUG/WritingBench](https://github.com/X-PLUG/WritingBench) - WritingBench: A Comprehensive Benchmark for Generative Writing
 - [nhaouari/obsidian-textgenerator-plugin](https://github.com/nhaouari/obsidian-textgenerator-plugin) - Text Generator is a versatile plugin for Obsidian that allows you to generate text content using various AI providers, including OpenAI, Anthropic, Google and local models.
 - [lilin90/awesome-technical-communication](https://github.com/lilin90/awesome-technical-communication) - 😎 A curated list of awesome resources about technical communication
