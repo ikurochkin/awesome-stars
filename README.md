@@ -1436,6 +1436,7 @@
 - [kafka](#kafka)
 - [kafka-cluster](#kafka-cluster)
 - [kanban](#kanban)
+- [kargo](#kargo)
 - [kata](#kata)
 - [katas](#katas)
 - [keepalived](#keepalived)
@@ -1443,6 +1444,7 @@
 - [key-value](#key-value)
 - [key-value-store](#key-value-store)
 - [keychain](#keychain)
+- [keycloak](#keycloak)
 - [kibana](#kibana)
 - [kindle](#kindle)
 - [kinesis](#kinesis)
@@ -3894,6 +3896,7 @@
 
 ## argocd 
 
+- [suxess-it/kubriX](https://github.com/suxess-it/kubriX) - Open-source Internal Developer Platform distribution for Kubernetes: Backstage, Argo CD, Kargo, Keycloak, OpenBao, Kyverno and Grafana preintegrated. Made in Europe.
 - [nklmilojevic/sofka](https://github.com/nklmilojevic/sofka) - A Kubernetes TUI, reimagined in Rust - built on kube-rs and ratatui, async-first from the ground up.
 - [skyhook-io/radar](https://github.com/skyhook-io/radar) - The missing open-source Kubernetes UI with a built-in MCP server for AI agents. See what's broken, why, and what changed. Issues, Topology, event timeline, Helm, GitOps, live service traffic, and clus
 - [Azure-Samples/aks-platform-engineering](https://github.com/Azure-Samples/aks-platform-engineering) - Opinionated AKS + OSS stack with ArgoCD, CAPZ/ASO or Crossplane, Terraform, Backstage
@@ -4450,6 +4453,7 @@
 
 ## backstage 
 
+- [suxess-it/kubriX](https://github.com/suxess-it/kubriX) - Open-source Internal Developer Platform distribution for Kubernetes: Backstage, Argo CD, Kargo, Keycloak, OpenBao, Kyverno and Grafana preintegrated. Made in Europe.
 - [shano/awesome-backstage](https://github.com/shano/awesome-backstage) - 📋 A curated list of awesome Backstage resources!
 - [electrolux-oss/infrawallet](https://github.com/electrolux-oss/infrawallet) - Backstage plugin that controls your cloud costs just in the way how you control your bank accounts
 - [Azure-Samples/aks-platform-engineering](https://github.com/Azure-Samples/aks-platform-engineering) - Opinionated AKS + OSS stack with ArgoCD, CAPZ/ASO or Crossplane, Terraform, Backstage
@@ -6700,6 +6704,7 @@
 
 ## crossplane 
 
+- [suxess-it/kubriX](https://github.com/suxess-it/kubriX) - Open-source Internal Developer Platform distribution for Kubernetes: Backstage, Argo CD, Kargo, Keycloak, OpenBao, Kyverno and Grafana preintegrated. Made in Europe.
 - [Azure-Samples/aks-platform-engineering](https://github.com/Azure-Samples/aks-platform-engineering) - Opinionated AKS + OSS stack with ArgoCD, CAPZ/ASO or Crossplane, Terraform, Backstage
 
 ## crowdsourcing 
@@ -7477,6 +7482,7 @@
 
 ## developer-portal 
 
+- [suxess-it/kubriX](https://github.com/suxess-it/kubriX) - Open-source Internal Developer Platform distribution for Kubernetes: Backstage, Argo CD, Kargo, Keycloak, OpenBao, Kyverno and Grafana preintegrated. Made in Europe.
 - [shano/awesome-backstage](https://github.com/shano/awesome-backstage) - 📋 A curated list of awesome Backstage resources!
 - [backstage/community-plugins](https://github.com/backstage/community-plugins) - Community plugins for Backstage
 - [lyft/clutch](https://github.com/lyft/clutch) - Extensible platform for infrastructure management
@@ -9557,6 +9563,7 @@
 
 ## gitops 
 
+- [suxess-it/kubriX](https://github.com/suxess-it/kubriX) - Open-source Internal Developer Platform distribution for Kubernetes: Backstage, Argo CD, Kargo, Keycloak, OpenBao, Kyverno and Grafana preintegrated. Made in Europe.
 - [hammadhaqqani/awesome-devops-ai](https://github.com/hammadhaqqani/awesome-devops-ai) - A curated list of 474 AI tools, agents, MCP servers, and resources for DevOps, SRE, and Platform Engineering — updated July 2026
 - [openchoreo/openchoreo](https://github.com/openchoreo/openchoreo) - OpenChoreo is an internal developer platform for Kubernetes
 - [stategraph/stategraph](https://github.com/stategraph/stategraph) - Open source Terraform and OpenTofu pull request automation
@@ -10405,6 +10412,7 @@
 
 ## helm 
 
+- [suxess-it/kubriX](https://github.com/suxess-it/kubriX) - Open-source Internal Developer Platform distribution for Kubernetes: Backstage, Argo CD, Kargo, Keycloak, OpenBao, Kyverno and Grafana preintegrated. Made in Europe.
 - [skyhook-io/radar](https://github.com/skyhook-io/radar) - The missing open-source Kubernetes UI with a built-in MCP server for AI agents. See what's broken, why, and what changed. Issues, Topology, event timeline, Helm, GitOps, live service traffic, and clus
 - [zarf-dev/zarf](https://github.com/zarf-dev/zarf) - The Airgap Native Package Manager for Kubernetes
 - [epam/edp-install](https://github.com/epam/edp-install) - Start from the KubeRocketCI (a.k.a. EPAM Delivery Platform) main page. This repository contains the Helm Chart templates that describe the installation of the main configuration (e.g. database registr
@@ -10714,6 +10722,7 @@
 
 ## idp 
 
+- [suxess-it/kubriX](https://github.com/suxess-it/kubriX) - Open-source Internal Developer Platform distribution for Kubernetes: Backstage, Argo CD, Kargo, Keycloak, OpenBao, Kyverno and Grafana preintegrated. Made in Europe.
 - [shano/awesome-backstage](https://github.com/shano/awesome-backstage) - 📋 A curated list of awesome Backstage resources!
 - [electrolux-oss/infrakitchen](https://github.com/electrolux-oss/infrakitchen) - InfraKitchen is an open source Developer Platform that brings Platform Engineering practices to infrastructure management.
 - [gimlet-io/gimlet](https://github.com/gimlet-io/gimlet) - Deployment tool built on Kubernetes to make the deploy, preview and rollback workflows accessible to everyone.
@@ -11007,6 +11016,7 @@
 
 ## internal-developer-platform 
 
+- [suxess-it/kubriX](https://github.com/suxess-it/kubriX) - Open-source Internal Developer Platform distribution for Kubernetes: Backstage, Argo CD, Kargo, Keycloak, OpenBao, Kyverno and Grafana preintegrated. Made in Europe.
 - [openchoreo/openchoreo](https://github.com/openchoreo/openchoreo) - OpenChoreo is an internal developer platform for Kubernetes
 - [redhat-developer/rhdh](https://github.com/redhat-developer/rhdh) - The repo formerly known as janus-idp/backstage-showcase
 
@@ -11431,6 +11441,10 @@
 - [anvarKhakimov/jira-metrics-plugin](https://github.com/anvarKhakimov/jira-metrics-plugin) - The Jira Metrics Plugin enhances Kanban boards in Jira with advanced analytics for better project management.
 - [roovo/obsidian-card-board](https://github.com/roovo/obsidian-card-board) - An Obsidian plugin to make working with tasks a pleasure (hopefully anyway).
 
+## kargo 
+
+- [suxess-it/kubriX](https://github.com/suxess-it/kubriX) - Open-source Internal Developer Platform distribution for Kubernetes: Backstage, Argo CD, Kargo, Keycloak, OpenBao, Kyverno and Grafana preintegrated. Made in Europe.
+
 ## kata 
 
 - [tekiegirl/Archangels](https://github.com/tekiegirl/Archangels) - Entry to the O'Reilly Autumn 2021 Architectural Kata
@@ -11458,6 +11472,10 @@
 ## keychain 
 
 - [sorah/envchain](https://github.com/sorah/envchain) - Environment variables meet macOS Keychain and gnome-keyring &lt;3
+
+## keycloak 
+
+- [suxess-it/kubriX](https://github.com/suxess-it/kubriX) - Open-source Internal Developer Platform distribution for Kubernetes: Backstage, Argo CD, Kargo, Keycloak, OpenBao, Kyverno and Grafana preintegrated. Made in Europe.
 
 ## kibana 
 
@@ -11544,6 +11562,7 @@
 
 ## kubernetes 
 
+- [suxess-it/kubriX](https://github.com/suxess-it/kubriX) - Open-source Internal Developer Platform distribution for Kubernetes: Backstage, Argo CD, Kargo, Keycloak, OpenBao, Kyverno and Grafana preintegrated. Made in Europe.
 - [alienplatform/alien](https://github.com/alienplatform/alien) - Infrastructure for software outside your cloud
 - [getcanyon-ai/canyon](https://github.com/getcanyon-ai/canyon) - Canyon reviews every deploy coding agents make, and runs the apps that pass.
 - [nklmilojevic/sofka](https://github.com/nklmilojevic/sofka) - A Kubernetes TUI, reimagined in Rust - built on kube-rs and ratatui, async-first from the ground up.
@@ -15450,6 +15469,7 @@
 
 ## platform-engineering 
 
+- [suxess-it/kubriX](https://github.com/suxess-it/kubriX) - Open-source Internal Developer Platform distribution for Kubernetes: Backstage, Argo CD, Kargo, Keycloak, OpenBao, Kyverno and Grafana preintegrated. Made in Europe.
 - [alienplatform/alien](https://github.com/alienplatform/alien) - Infrastructure for software outside your cloud
 - [getcanyon-ai/canyon](https://github.com/getcanyon-ai/canyon) - Canyon reviews every deploy coding agents make, and runs the apps that pass.
 - [hammadhaqqani/awesome-devops-ai](https://github.com/hammadhaqqani/awesome-devops-ai) - A curated list of 474 AI tools, agents, MCP servers, and resources for DevOps, SRE, and Platform Engineering — updated July 2026
