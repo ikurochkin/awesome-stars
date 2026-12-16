@@ -70,6 +70,7 @@
 - [ai-infra](#ai-infra)
 - [ai-infrastructure](#ai-infrastructure)
 - [ai-memory](#ai-memory)
+- [ai-observability](#ai-observability)
 - [ai-orchestration](#ai-orchestration)
 - [ai-platform](#ai-platform)
 - [ai-project](#ai-project)
@@ -351,7 +352,6 @@
 - [campaign-management](#campaign-management)
 - [canary](#canary)
 - [capacity-planning](#capacity-planning)
-- [capistrano](#capistrano)
 - [carbon](#carbon)
 - [cards-against-humanity](#cards-against-humanity)
 - [career](#career)
@@ -3335,6 +3335,10 @@
 - [iwe-org/iwe](https://github.com/iwe-org/iwe) - Markdown knowledge graph — LSP for your editor, CLI + MCP memory for your AI agents
 - [memgraph/memgraph](https://github.com/memgraph/memgraph) - High-performance open-source in-memory graph database for GraphRAG, AI memory, agentic AI, and real-time graph analytics. Cypher-compatible, built in C++.
 
+## ai-observability 
+
+- [SigNoz/signoz](https://github.com/SigNoz/signoz) - SigNoz is an open-source, OpenTelemetry-native observability platform for your team and their AI agents. Get logs, metrics, and traces in one tool with features like APM, distributed tracing, log mana
+
 ## ai-orchestration 
 
 - [iflytek/skillhub](https://github.com/iflytek/skillhub) - Self-hosted, open-source agent skill registry for enterprises. Publish & version skill packages, govern with RBAC and audit logs, deploy   on-premise with Docker or Kubernetes.
@@ -3620,7 +3624,7 @@
 - [joedicastro/vps-comparison](https://github.com/joedicastro/vps-comparison) - A comparison between some VPS providers. It uses Ansible to perform a series of automated benchmark tests over the VPS servers that you specify. It allows the reproducibility of those tests by anyone 
 - [ansible-community/ara](https://github.com/ansible-community/ara) - ARA Records Ansible and makes it easier to understand and troubleshoot.
 - [ansible/ansible-lint](https://github.com/ansible/ansible-lint) - ansible-lint checks playbooks for practices and behavior that could potentially be improved and can fix some of the most common ones for you
-- [ansistrano/deploy](https://github.com/ansistrano/deploy) - Ansible role to deploy scripting applications like PHP, Python, Ruby, etc. in a capistrano style
+- [ansistrano/deploy](https://github.com/ansistrano/deploy) - Atomic releases for PHP, Python, Ruby and Node.js applications, straight from Ansible. Rollbacks with ansistrano.rollback.
 - [express42/ansible-repertory](https://github.com/express42/ansible-repertory) - 
 - [nickjj/ansigenome](https://github.com/nickjj/ansigenome) - A tool to help you gather information and manage your Ansible roles.
 - [pytest-dev/pytest-testinfra](https://github.com/pytest-dev/pytest-testinfra) - Testinfra test your infrastructures
@@ -3636,7 +3640,7 @@
 ## ansible-roles 
 
 - [lean-delivery/ansible-development-kit](https://github.com/lean-delivery/ansible-development-kit) - Ansible Development Kit (roles development)
-- [ansistrano/deploy](https://github.com/ansistrano/deploy) - Ansible role to deploy scripting applications like PHP, Python, Ruby, etc. in a capistrano style
+- [ansistrano/deploy](https://github.com/ansistrano/deploy) - Atomic releases for PHP, Python, Ruby and Node.js applications, straight from Ansible. Rollbacks with ansistrano.rollback.
 
 ## ansible-tower 
 
@@ -4969,10 +4973,6 @@
 ## capacity-planning 
 
 - [dastergon/awesome-sre](https://github.com/dastergon/awesome-sre) - A curated list of Site Reliability and Production Engineering resources.
-
-## capistrano 
-
-- [ansistrano/deploy](https://github.com/ansistrano/deploy) - Ansible role to deploy scripting applications like PHP, Python, Ruby, etc. in a capistrano style
 
 ## carbon 
 
@@ -7343,7 +7343,7 @@
 
 ## deploy 
 
-- [ansistrano/deploy](https://github.com/ansistrano/deploy) - Ansible role to deploy scripting applications like PHP, Python, Ruby, etc. in a capistrano style
+- [ansistrano/deploy](https://github.com/ansistrano/deploy) - Atomic releases for PHP, Python, Ruby and Node.js applications, straight from Ansible. Rollbacks with ansistrano.rollback.
 - [express42/strano](https://github.com/express42/strano) - Strano is a web UI to run any tasks (but mostly Capistrano) from any of your git repo.
 
 ## deploy-tool 
@@ -7352,7 +7352,7 @@
 
 ## deployer 
 
-- [ansistrano/deploy](https://github.com/ansistrano/deploy) - Ansible role to deploy scripting applications like PHP, Python, Ruby, etc. in a capistrano style
+- [ansistrano/deploy](https://github.com/ansistrano/deploy) - Atomic releases for PHP, Python, Ruby and Node.js applications, straight from Ansible. Rollbacks with ansistrano.rollback.
 
 ## deployment 
 
@@ -7362,7 +7362,7 @@
 - [KusionStack/kusion](https://github.com/KusionStack/kusion) - Declarative Intent Driven Platform Orchestrator for Internal Developer Platform (IDP).
 - [StackStorm/st2](https://github.com/StackStorm/st2) - StackStorm (aka "IFTTT for Ops") is event-driven automation for auto-remediation, incident responses, troubleshooting, deployments, and more for DevOps and SREs. Includes rules engine, workflow, 160 i
 - [mbtproject/mbt](https://github.com/mbtproject/mbt) - The most flexible build tool for monorepo
-- [ansistrano/deploy](https://github.com/ansistrano/deploy) - Ansible role to deploy scripting applications like PHP, Python, Ruby, etc. in a capistrano style
+- [ansistrano/deploy](https://github.com/ansistrano/deploy) - Atomic releases for PHP, Python, Ruby and Node.js applications, straight from Ansible. Rollbacks with ansistrano.rollback.
 - [applikatoni/applikatoni](https://github.com/applikatoni/applikatoni) - :pizza: A self-hosted deployment server for your team
 - [rundeck/rundeck](https://github.com/rundeck/rundeck) - Enable Self-Service Operations: Give specific users access to your existing tools, services, and scripts
 - [cobbler/cobbler](https://github.com/cobbler/cobbler) - Cobbler is a versatile Linux deployment server
@@ -7375,12 +7375,12 @@
 
 ## deployment-strategy 
 
-- [ansistrano/deploy](https://github.com/ansistrano/deploy) - Ansible role to deploy scripting applications like PHP, Python, Ruby, etc. in a capistrano style
+- [ansistrano/deploy](https://github.com/ansistrano/deploy) - Atomic releases for PHP, Python, Ruby and Node.js applications, straight from Ansible. Rollbacks with ansistrano.rollback.
 
 ## deployments 
 
 - [argoproj/argo-rollouts](https://github.com/argoproj/argo-rollouts) - Progressive Delivery for Kubernetes
-- [ansistrano/deploy](https://github.com/ansistrano/deploy) - Ansible role to deploy scripting applications like PHP, Python, Ruby, etc. in a capistrano style
+- [ansistrano/deploy](https://github.com/ansistrano/deploy) - Atomic releases for PHP, Python, Ruby and Node.js applications, straight from Ansible. Rollbacks with ansistrano.rollback.
 
 ## deprecated 
 
@@ -10550,7 +10550,7 @@
 ## hooks 
 
 - [release-it/release-it](https://github.com/release-it/release-it) - 🚀 Automate versioning and package publishing
-- [ansistrano/deploy](https://github.com/ansistrano/deploy) - Ansible role to deploy scripting applications like PHP, Python, Ruby, etc. in a capistrano style
+- [ansistrano/deploy](https://github.com/ansistrano/deploy) - Atomic releases for PHP, Python, Ruby and Node.js applications, straight from Ansible. Rollbacks with ansistrano.rollback.
 
 ## hosting 
 
@@ -16422,7 +16422,6 @@
 - [surveyjs/survey-creator](https://github.com/surveyjs/survey-creator) - Embeddable JSON form builder for React, Angular, Vue, and plain JavaScript. Drag-and-drop UI, your backend.
 - [LimeSurvey/LimeSurvey](https://github.com/LimeSurvey/LimeSurvey) - 🔥 LimeSurvey – A powerful, open-source survey platform. A free alternative to SurveyMonkey, Typeform, Qualtrics, and Google Forms, making it simple to create online surveys and forms with unmatched fl
 - [formbricks/formbricks](https://github.com/formbricks/formbricks) - The Open Source Qualtrics Alternative
-- [SigNoz/signoz](https://github.com/SigNoz/signoz) - SigNoz is an open-source, OpenTelemetry-native observability platform for your team and their AI agents. Get logs, metrics, and traces in one tool with features like APM, distributed tracing, log mana
 - [markdoc/markdoc](https://github.com/markdoc/markdoc) - A powerful, flexible, Markdown-based authoring framework.
 - [uber/baseweb](https://github.com/uber/baseweb) - A React Component library implementing the Base design language
 - [ks888/LambStatus](https://github.com/ks888/LambStatus) - [Maintenance mode] Serverless Status Page System
