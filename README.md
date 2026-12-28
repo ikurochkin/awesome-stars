@@ -71,6 +71,7 @@
 - [ai-infra](#ai-infra)
 - [ai-infrastructure](#ai-infrastructure)
 - [ai-memory](#ai-memory)
+- [ai-native](#ai-native)
 - [ai-observability](#ai-observability)
 - [ai-orchestration](#ai-orchestration)
 - [ai-platform](#ai-platform)
@@ -90,6 +91,7 @@
 - [ai-workflows](#ai-workflows)
 - [ai-writing](#ai-writing)
 - [aicoding](#aicoding)
+- [aidlc](#aidlc)
 - [aiops](#aiops)
 - [air-gapped](#air-gapped)
 - [airgap](#airgap)
@@ -279,6 +281,7 @@
 - [behaviour](#behaviour)
 - [benchmark](#benchmark)
 - [benchmarking](#benchmarking)
+- [benchmarks](#benchmarks)
 - [best-of-list](#best-of-list)
 - [best-practices](#best-practices)
 - [bestpractices](#bestpractices)
@@ -868,6 +871,7 @@
 - [dribbble](#dribbble)
 - [drift](#drift)
 - [drift-detection](#drift-detection)
+- [driven](#driven)
 - [driver](#driver)
 - [drones](#drones)
 - [drop-in-replacement](#drop-in-replacement)
@@ -1116,6 +1120,7 @@
 - [github](#github)
 - [github-action](#github-action)
 - [github-actions](#github-actions)
+- [github-actions-runner](#github-actions-runner)
 - [github-api](#github-api)
 - [github-app](#github-app)
 - [github-automation](#github-automation)
@@ -2419,6 +2424,7 @@
 - [spec-driven](#spec-driven)
 - [spec-driven-development](#spec-driven-development)
 - [specification](#specification)
+- [specs](#specs)
 - [spell-checker](#spell-checker)
 - [spellcheck](#spellcheck)
 - [sphinx](#sphinx)
@@ -3171,6 +3177,7 @@
 
 ## ai 
 
+- [fabriqaai/specs.md](https://github.com/fabriqaai/specs.md) - specs.md - ai-dlc spec driven development framework
 - [CloudOpsBench/CloudOpsBench](https://github.com/CloudOpsBench/CloudOpsBench) - Open-source benchmark of real-world cloud operations tasks for evaluating AI agents: decommissions, migrations, config changes and incident fixes, each with seeded state, a grader and a reference solu
 - [alienplatform/alien](https://github.com/alienplatform/alien) - Infrastructure for software outside your cloud
 - [unslothai/unsloth](https://github.com/unslothai/unsloth) - Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.
@@ -3355,6 +3362,10 @@
 - [iwe-org/iwe](https://github.com/iwe-org/iwe) - Markdown knowledge graph — persistent memory for you and your AI agents
 - [memgraph/memgraph](https://github.com/memgraph/memgraph) - High-performance open-source in-memory graph database for GraphRAG, AI memory, agentic AI, and real-time graph analytics. Cypher-compatible, built in C++.
 
+## ai-native 
+
+- [fabriqaai/specs.md](https://github.com/fabriqaai/specs.md) - specs.md - ai-dlc spec driven development framework
+
 ## ai-observability 
 
 - [SigNoz/signoz](https://github.com/SigNoz/signoz) - SigNoz is an open-source, OpenTelemetry-native observability platform for your team and their AI agents. Get logs, metrics, and traces in one tool with features like APM, distributed tracing, log mana
@@ -3438,6 +3449,10 @@
 ## aicoding 
 
 - [intent-driven-dev/openspec-schemas](https://github.com/intent-driven-dev/openspec-schemas) - Collection of OpenSpec Custom Schema for Workflows other than standard spec-driven schema that is included in OpenSpec.
+
+## aidlc 
+
+- [fabriqaai/specs.md](https://github.com/fabriqaai/specs.md) - specs.md - ai-dlc spec driven development framework
 
 ## aiops 
 
@@ -4632,6 +4647,7 @@
 
 ## benchmark 
 
+- [lockyer-labs/runnersbench](https://github.com/lockyer-labs/runnersbench) - Benchmarks for GitHub Actions runner providers
 - [bencherdev/bencher](https://github.com/bencherdev/bencher) - 🐰 Bencher - Continuous Benchmarking
 - [phamquiluan/RCAEval](https://github.com/phamquiluan/RCAEval) - [FSE'26, WWW'25, ASE'24] RCAEval: A Benchmark for Root Cause Analysis.
 - [Ayanami0730/deep_research_bench](https://github.com/Ayanami0730/deep_research_bench) - DeepResearch Bench: A Comprehensive Benchmark for Deep Research Agents
@@ -4647,6 +4663,10 @@
 - [bencherdev/bencher](https://github.com/bencherdev/bencher) - 🐰 Bencher - Continuous Benchmarking
 - [lesovsky/noisia](https://github.com/lesovsky/noisia) - Harmful workload generator for PostgreSQL
 - [locustio/locust](https://github.com/locustio/locust) - Write scalable load tests in plain Python 🚗💨
+
+## benchmarks 
+
+- [lockyer-labs/runnersbench](https://github.com/lockyer-labs/runnersbench) - Benchmarks for GitHub Actions runner providers
 
 ## best-of-list 
 
@@ -5345,6 +5365,7 @@
 
 ## ci 
 
+- [lockyer-labs/runnersbench](https://github.com/lockyer-labs/runnersbench) - Benchmarks for GitHub Actions runner providers
 - [Flagsmith/flagsmith](https://github.com/Flagsmith/flagsmith) - Flagsmith is an open-source feature flag platform with remote config and experimentation. Choose from self-hosted or cloud deployment options.
 - [bencherdev/bencher](https://github.com/bencherdev/bencher) - 🐰 Bencher - Continuous Benchmarking
 - [DXHeroes/dx-scanner](https://github.com/DXHeroes/dx-scanner) - CLI tool that allows you to measure quality of a team work and an app based on your source code.
@@ -6450,6 +6471,7 @@
 
 ## context-engineering 
 
+- [fabriqaai/specs.md](https://github.com/fabriqaai/specs.md) - specs.md - ai-dlc spec driven development framework
 - [google/elephant-goldfish-model](https://github.com/google/elephant-goldfish-model) - Open-source plugin for designing and reviewing software with agents
 - [Picrew/awesome-agent-harness](https://github.com/Picrew/awesome-agent-harness) - An awesome list of Agent Harness engineering resources, including GitHub projects, tools, benchmarks, and practical guides.
 - [semantica-agi/semantica](https://github.com/semantica-agi/semantica) - Graph-Native Semantic Layer for Trustworthy Enterprise AI
@@ -6513,6 +6535,7 @@
 
 ## continuous-integration 
 
+- [lockyer-labs/runnersbench](https://github.com/lockyer-labs/runnersbench) - Benchmarks for GitHub Actions runner providers
 - [Flagsmith/flagsmith](https://github.com/Flagsmith/flagsmith) - Flagsmith is an open-source feature flag platform with remote config and experimentation. Choose from self-hosted or cloud deployment options.
 - [lycheeverse/lychee-action](https://github.com/lycheeverse/lychee-action) - Github action to check for broken links in Markdown, HTML, and text files using lychee, a fast link checker written in Rust.
 - [lastbackend/lastbackend](https://github.com/lastbackend/lastbackend) - System for containerized apps management. From build to scaling.
@@ -7623,6 +7646,7 @@
 
 ## development 
 
+- [fabriqaai/specs.md](https://github.com/fabriqaai/specs.md) - specs.md - ai-dlc spec driven development framework
 - [github/spec-kit](https://github.com/github/spec-kit) - 💫 Toolkit to help you get started with SDD or any other process!
 - [HowProgrammingWorks/SelfAssessment](https://github.com/HowProgrammingWorks/SelfAssessment) - Software engineering self assessment
 - [okteto/okteto](https://github.com/okteto/okteto) - Develop your applications directly in your Kubernetes Cluster
@@ -7642,6 +7666,7 @@
 
 ## devops 
 
+- [lockyer-labs/runnersbench](https://github.com/lockyer-labs/runnersbench) - Benchmarks for GitHub Actions runner providers
 - [nklmilojevic/sofka](https://github.com/nklmilojevic/sofka) - A Kubernetes TUI, reimagined in Rust - built on kube-rs and ratatui, async-first from the ground up.
 - [fadeinflames/game-of-incidents](https://github.com/fadeinflames/game-of-incidents) - Game of Incidents: incident-training platform with live broken Linux hosts and Kubernetes clusters in the browser. Self-hosted, one-command install.
 - [opsknight-labs/OpsKnight](https://github.com/opsknight-labs/OpsKnight) - The complete open-source platform for on-call management, incident response, and status pages. Self-hosted, extensible, and built for DevOps & SRE teams.
@@ -8291,6 +8316,10 @@
 
 - [platform-engineering-labs/formae](https://github.com/platform-engineering-labs/formae) - Open-source Infrastructure As Code that starts from what already runs. formae discovers your estate, versions drift and hands back current code. A Terraform and Pulumi alternative built on Pkl, with a
 - [rootsami/terradrift](https://github.com/rootsami/terradrift) - A tool to detect drifts in terraform IaC
+
+## driven 
+
+- [fabriqaai/specs.md](https://github.com/fabriqaai/specs.md) - specs.md - ai-dlc spec driven development framework
 
 ## driver 
 
@@ -9304,6 +9333,7 @@
 
 ## genai 
 
+- [fabriqaai/specs.md](https://github.com/fabriqaai/specs.md) - specs.md - ai-dlc spec driven development framework
 - [agentevals-dev/agentevals](https://github.com/agentevals-dev/agentevals) - agentevals is a framework-agnostic evaluations solution based on OpenTelemetry traces
 - [langgenius/dify](https://github.com/langgenius/dify) - Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without reb
 - [jedi4ever/learning-llms-and-genai-for-dev-sec-ops](https://github.com/jedi4ever/learning-llms-and-genai-for-dev-sec-ops) - A set of lessons aimed at anyone learning LLM and generative AI concepts,  with sections on operations and security, as well as development.
@@ -9503,6 +9533,7 @@
 
 ## github-actions 
 
+- [lockyer-labs/runnersbench](https://github.com/lockyer-labs/runnersbench) - Benchmarks for GitHub Actions runner providers
 - [stategraph/stategraph](https://github.com/stategraph/stategraph) - Open source Terraform and OpenTofu pull request automation
 - [github-community-projects/issue-metrics](https://github.com/github-community-projects/issue-metrics) - Gather metrics on issues/prs/discussions such as time to first response, count of issues opened, closed, etc.
 - [noise-rest/tf-via-pr](https://github.com/noise-rest/tf-via-pr) - Plan and apply Terraform/OpenTofu via PR automation, using best practices for secure and scalable IaC workflows.
@@ -9515,6 +9546,10 @@
 - [diggerhq/digger](https://github.com/diggerhq/digger) - Digger is an open source IaC orchestration tool. Digger allows you to run IaC in your existing CI pipeline ⚡️
 - [rhysd/actionlint](https://github.com/rhysd/actionlint) - :octocat: Static checker for GitHub Actions workflow files
 - [community/community](https://github.com/community/community) - Public feedback discussions for: GitHub Mobile, GitHub Discussions, GitHub Codespaces, GitHub Sponsors, GitHub Issues and more!
+
+## github-actions-runner 
+
+- [lockyer-labs/runnersbench](https://github.com/lockyer-labs/runnersbench) - Benchmarks for GitHub Actions runner providers
 
 ## github-api 
 
@@ -12231,6 +12266,7 @@
 
 ## llm 
 
+- [fabriqaai/specs.md](https://github.com/fabriqaai/specs.md) - specs.md - ai-dlc spec driven development framework
 - [RyanAlberts/best-of-Agent-Harnesses](https://github.com/RyanAlberts/best-of-Agent-Harnesses) - 🏆 Ranked list of 187 AI agent harnesses, plus templates, playbooks, MCP, and learning resources. Rescored weekly.
 - [google/elephant-goldfish-model](https://github.com/google/elephant-goldfish-model) - Open-source plugin for designing and reviewing software with agents
 - [jundot/omlx](https://github.com/jundot/omlx) - LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar
@@ -14251,6 +14287,7 @@
 
 ## others 
 
+- [davidtemkin/declarelang](https://github.com/davidtemkin/declarelang) - A UI language for you and your AI
 - [awslabs/aidlc-workflows](https://github.com/awslabs/aidlc-workflows) - AI-Driven Life Cycle (AI-DLC) adaptive workflow steering rules for AI coding agents
 - [Devographics/Monorepo](https://github.com/Devographics/Monorepo) - Monorepo containing the State of JS apps
 - [Devographics/surveys](https://github.com/Devographics/surveys) - YAML config files for the Devographics surveys
@@ -17405,6 +17442,7 @@
 
 ## sdd 
 
+- [fabriqaai/specs.md](https://github.com/fabriqaai/specs.md) - specs.md - ai-dlc spec driven development framework
 - [intent-driven-dev/openspec-schemas](https://github.com/intent-driven-dev/openspec-schemas) - Collection of OpenSpec Custom Schema for Workflows other than standard spec-driven schema that is included in OpenSpec.
 
 ## sdk 
@@ -18166,6 +18204,7 @@
 
 ## spec 
 
+- [fabriqaai/specs.md](https://github.com/fabriqaai/specs.md) - specs.md - ai-dlc spec driven development framework
 - [github/spec-kit](https://github.com/github/spec-kit) - 💫 Toolkit to help you get started with SDD or any other process!
 - [OpenSLO/OpenSLO](https://github.com/OpenSLO/OpenSLO) - Open specification for defining and expressing service level objectives (SLO)
 - [zuazo/dockerspec](https://github.com/zuazo/dockerspec) - A small Ruby Gem to run RSpec and Serverspec, Infrataster and Capybara tests against Dockerfiles or Docker images easily.
@@ -18188,6 +18227,10 @@
 - [spdx/spdx-spec](https://github.com/spdx/spdx-spec) - The System Package Data Exchange (SPDX) specification in Markdown and HTML formats.
 - [OpenSLO/OpenSLO](https://github.com/OpenSLO/OpenSLO) - Open specification for defining and expressing service level objectives (SLO)
 - [conventional-commits/conventionalcommits.org](https://github.com/conventional-commits/conventionalcommits.org) - The conventional commits specification
+
+## specs 
+
+- [fabriqaai/specs.md](https://github.com/fabriqaai/specs.md) - specs.md - ai-dlc spec driven development framework
 
 ## spell-checker 
 
