@@ -678,6 +678,7 @@
 - [data](#data)
 - [data-analysis](#data-analysis)
 - [data-catalog](#data-catalog)
+- [data-contracts](#data-contracts)
 - [data-discovery](#data-discovery)
 - [data-driven](#data-driven)
 - [data-engineer](#data-engineer)
@@ -735,6 +736,7 @@
 - [decentralized](#decentralized)
 - [decentralized-database](#decentralized-database)
 - [decision-making](#decision-making)
+- [decision-record](#decision-record)
 - [decisions](#decisions)
 - [deep-learning](#deep-learning)
 - [deep-neural-networks](#deep-neural-networks)
@@ -7060,6 +7062,11 @@
 
 - [open-metadata/OpenMetadata](https://github.com/open-metadata/OpenMetadata) - The Open Context Layer for Data and AI ,  OpenMetadata is the open platform for building trusted data context and business semantics for humans, AI assistants, and agents.
 
+## data-contracts 
+
+- [bitol-io/open-data-contract-standard](https://github.com/bitol-io/open-data-contract-standard) - Home of the Open Data Contract Standard (ODCS).
+- [open-metadata/OpenMetadata](https://github.com/open-metadata/OpenMetadata) - The Open Context Layer for Data and AI ,  OpenMetadata is the open platform for building trusted data context and business semantics for humans, AI assistants, and agents.
+
 ## data-discovery 
 
 - [open-metadata/OpenMetadata](https://github.com/open-metadata/OpenMetadata) - The Open Context Layer for Data and AI ,  OpenMetadata is the open platform for building trusted data context and business semantics for humans, AI assistants, and agents.
@@ -7346,6 +7353,10 @@
 
 - [mayadata-io/culture](https://github.com/mayadata-io/culture) - Team Culture, Processes, Handbooks
 - [kuchin/awesome-cto](https://github.com/kuchin/awesome-cto) - A curated and opinionated list of resources for Chief Technology Officers, with the emphasis on startups
+
+## decision-record 
+
+- [architecture-decision-record/architecture-decision-record](https://github.com/architecture-decision-record/architecture-decision-record) - Architecture decision record (ADR) examples for software planning, IT leadership, and template documentation
 
 ## decisions 
 
