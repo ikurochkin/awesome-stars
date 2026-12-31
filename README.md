@@ -377,6 +377,7 @@
 - [centos](#centos)
 - [ceph](#ceph)
 - [certificate](#certificate)
+- [cfp](#cfp)
 - [cgroups](#cgroups)
 - [changelog](#changelog)
 - [changelog-generator](#changelog-generator)
@@ -1783,6 +1784,7 @@
 - [news](#news)
 - [newsletter](#newsletter)
 - [newsletter-management](#newsletter-management)
+- [newsletter-software](#newsletter-software)
 - [next-auth](#next-auth)
 - [nextjs](#nextjs)
 - [nfc](#nfc)
@@ -5122,6 +5124,11 @@
 - [gravitational/teleport](https://github.com/gravitational/teleport) - The easiest, and most secure way to access and protect all of your infrastructure.
 - [schubergphilis/chef-acme](https://github.com/schubergphilis/chef-acme) - Chef cookbook to request SSL certificates at Let's Encrypt
 - [go-acme/lego](https://github.com/go-acme/lego) - Let's Encrypt/ACME client and library written in Go
+
+## cfp 
+
+- [yegor256/awesome-cfp](https://github.com/yegor256/awesome-cfp) - Curated list of open Call-for-Papers in SE/PL scientific conferences: we keep an eye on all of them!
+- [scraly/developers-conferences-agenda](https://github.com/scraly/developers-conferences-agenda) - developers.events is a community-driven platform listing developer/tech conferences and Calls for Papers (CFPs) worldwide with a list, a calendar and a map view. It helps organizers, speakers, sponsor
 
 ## cgroups 
 
@@ -13550,6 +13557,10 @@
 - [oskardudycz/ArchitectureWeekly](https://github.com/oskardudycz/ArchitectureWeekly) - Architecture Weekly - links and resources to boost your knowledge and developer skills
 
 ## newsletter-management 
+
+- [knadh/listmonk](https://github.com/knadh/listmonk) - High performance, self-hosted, newsletter and mailing list manager with a modern dashboard. Single binary app.
+
+## newsletter-software 
 
 - [knadh/listmonk](https://github.com/knadh/listmonk) - High performance, self-hosted, newsletter and mailing list manager with a modern dashboard. Single binary app.
 
